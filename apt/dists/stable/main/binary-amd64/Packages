@@ -1,0 +1,17 @@
+Package: nucleus
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: database
+Maintainer: nucleus <nucleus@users.noreply.github.com>
+Filename: pool/main/nucleus_0.1.0_amd64.deb
+Size: 23346968
+MD5sum: 026da95f6fcbe8a1d1bf133b5570ecf2
+SHA1: 6c9186bcbdf7b78e96029b0df0bfa4dffdffafa5
+SHA256: d605d110f2ccdd128d32a12044a31da28f81a365076753fd911a0939300daca7
+SHA512: 7a80d39451ed65d1688b20b8b2dd74bc39ac9602609f4fd48ee94c49b607cc7755594ed7de36bc555b36d7d5fc932ea4297bfb2c8c0098b7e73978363e95857b
+Homepage: https://github.com/davidsarosi92/nucleus
+Description: A database: SQL, documents, vectors and text search in one engine
+ The nucleus command (server, SQL shell, tools) and ncsql, statically
+ linked.
+

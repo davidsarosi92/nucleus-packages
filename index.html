@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>nucleus packages</title>
+<style>body{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.5}pre{background:#f4f4f4;padding:.8rem;overflow:auto}</style>
+</head><body>
+<h1>Installing nucleus</h1>
+<p>The packages of <a href="https://github.com/davidsarosi92/nucleus">nucleus</a>'s releases (x86_64, aarch64, i686; any distribution: the programs are static). Installing them also installs nucleus as the machine's service (<code>NUCLEUS_SERVICE=no</code> skips it).</p>
+<h2>Windows, macOS</h2>
+<p>nucleus 0.1.0's installers, from its <a href="https://github.com/davidsarosi92/nucleus/releases/tag/v0.1.0">release</a> (checksums in its <code>SHA256SUMS</code>):</p>
+<ul>
+<li>Windows: <a href="https://github.com/davidsarosi92/nucleus/releases/download/v0.1.0/nucleus-0.1.0-windows-x86_64.msi">nucleus-0.1.0-windows-x86_64.msi</a></li>
+<li>macOS, Apple silicon: <a href="https://github.com/davidsarosi92/nucleus/releases/download/v0.1.0/nucleus-0.1.0-macos-aarch64.pkg">nucleus-0.1.0-macos-aarch64.pkg</a></li>
+<li>macOS, Intel: <a href="https://github.com/davidsarosi92/nucleus/releases/download/v0.1.0/nucleus-0.1.0-macos-x86_64.pkg">nucleus-0.1.0-macos-x86_64.pkg</a></li>
+</ul>
+<h2>Debian, Ubuntu</h2>
+<pre>sudo install -d /etc/apt/keyrings
+sudo curl -fsSLo /etc/apt/keyrings/nucleus.asc https://davidsarosi92.github.io/nucleus-packages/nucleus.asc
+sudo curl -fsSLo /etc/apt/sources.list.d/nucleus.sources https://davidsarosi92.github.io/nucleus-packages/nucleus.sources
+sudo apt update &amp;&amp; sudo apt install nucleus</pre>
+<h2>Fedora, RHEL</h2>
+<pre>sudo curl -fsSLo /etc/yum.repos.d/nucleus.repo https://davidsarosi92.github.io/nucleus-packages/nucleus.repo
+sudo dnf install nucleus</pre>
+<p>Signed by the key <code>F9F58BF2280ADA0C0BA698AF3969CD9EE51EA81D</code> (<a href="nucleus.asc">nucleus.asc</a>).</p>
+</body></html>
