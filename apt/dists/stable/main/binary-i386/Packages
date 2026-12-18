@@ -49,3 +49,20 @@ Description: A database: SQL, documents, vectors and text search in one engine
  The nucleus command (server, SQL shell, tools) and ncsql, statically
  linked.
 
+Package: nucleus
+Architecture: i386
+Version: 0.2.1
+Priority: optional
+Section: database
+Maintainer: nucleus <nucleus@users.noreply.github.com>
+Filename: pool/main/nucleus_0.2.1_i386.deb
+Size: 25183042
+MD5sum: fc3ee614a0736a02b24a8b52af171b64
+SHA1: 07904163da3d3e3cc75196b52f1f060313e40846
+SHA256: 14249daf303a9f2a991fbe120027814ffb07515444e739bd68b5729e5d437460
+SHA512: deb9f49df15ec57911ca479095a7e5b0f6df89417fc5d192bd30e79548c0c1beff0ee6622fb3f7753807c8fcd0ed7ce55ad52ee1cfc03c0c5a06f82fbc82f16c
+Homepage: https://github.com/davidsarosi92/nucleus
+Description: A database: SQL, documents, vectors and text search in one engine
+ The nucleus command (server, SQL shell, tools) and ncsql, statically
+ linked.
+
