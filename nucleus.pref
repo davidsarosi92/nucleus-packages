@@ -1,0 +1,6 @@
+Explanation: nucleus, the database, from its own repository (its Release's
+Explanation: Origin is nucleus), not the distribution's package of the same
+Explanation: name: from Debian 14 and Ubuntu 26.04 on, a periodic table.
+Package: nucleus
+Pin: release o=nucleus
+Pin-Priority: 1001
