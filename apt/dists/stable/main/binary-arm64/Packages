@@ -1,22 +1,5 @@
 Package: nucleus
 Architecture: arm64
-Version: 0.4.3
-Priority: optional
-Section: database
-Maintainer: nucleus <nucleus@users.noreply.github.com>
-Filename: pool/main/nucleus_0.4.3_arm64.deb
-Size: 25034590
-MD5sum: 60311d7745c3c2bbfcbc9db3f8dceef6
-SHA1: e4c8072d8f01546ea161520c2fa5fcb2017325da
-SHA256: 4a6eace88bb21bcaf5722bf95e8cdc4c3724744ba4a54324452e59dc32f6f623
-SHA512: f80df272d3d707e9aec26bfca937ffceba953f5e784a7cc71796a8182b80ae699430bb4cb183f266378ee384a9ea0709f8aaa5b648156a2311db115a9b1c5889
-Homepage: https://github.com/davidsarosi92/nucleus
-Description: A database: SQL, documents, vectors and text search in one engine
- The nucleus command (server, SQL shell, tools) and ncsql, statically
- linked.
-
-Package: nucleus
-Architecture: arm64
 Version: 0.4.4
 Priority: optional
 Section: database
@@ -78,6 +61,23 @@ MD5sum: 6620a603a348583f113d11872005e414
 SHA1: f3bd3e1a387d60337c9049132e2f478dd094e6f2
 SHA256: 5378cae9d19a57c0f78c997115ad81281857440aaf85b7fe7c28843e4f3903bb
 SHA512: 16e2312c538ac59334be201ecddecf95abd6b2004d939bcbb6be5a2e0e5e51ad943ee80304fa1fa556cf03364e88264fce2d1c39b55f477cff8f836387013136
+Homepage: https://github.com/davidsarosi92/nucleus
+Description: A database: SQL, documents, vectors and text search in one engine
+ The nucleus command (server, SQL shell, tools) and ncsql, statically
+ linked.
+
+Package: nucleus
+Architecture: arm64
+Version: 0.4.8
+Priority: optional
+Section: database
+Maintainer: nucleus <nucleus@users.noreply.github.com>
+Filename: pool/main/nucleus_0.4.8_arm64.deb
+Size: 25311350
+MD5sum: 4a076459c6e0d1399690aa2b9de33d0c
+SHA1: cb186fa35c4ebb59688cdc40992df57e614b7d4c
+SHA256: ab4785280659bd676d54b25ffc3c0df713469790726992631c5952ca13a36d00
+SHA512: 5a79f9f903232d7c2ee16ab5fdc7af1cb05f8d3b16f863266ea3974f134e8bd5d565f08fb31a9571bbcc4bd15c1c2dc02f5926e29d080fddfdd768d1aa44b992
 Homepage: https://github.com/davidsarosi92/nucleus
 Description: A database: SQL, documents, vectors and text search in one engine
  The nucleus command (server, SQL shell, tools) and ncsql, statically
